@@ -216,7 +216,7 @@ class DisplayParameters(BaseModel):
     remaining_time_to_min_soc: int = Field(None, alias="RemainingTimeToMinimumSOC")
     remaining_time_to_target_soc: int = Field(None, alias="RemainingTimeToTargetSOC")
     remaining_time_to_max_soc: int = Field(None, alias="RemainingTimeToMaximumSOC")
-    charging_complete: bool = Field(..., alias="ChargingComplete")
+    charging_complete: bool = Field(None, alias="ChargingComplete")
     battery_energy_capacity: RationalNumber = Field(None, alias="BatteryEnergyCapacity")
     inlet_hot: bool = Field(None, alias="InletHot")
 
